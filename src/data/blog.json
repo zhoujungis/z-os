@@ -1,7 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulAt": "2026-11-29T09:29:09.062Z",
+  "lastSuccessfulAt": "2026-11-30T10:38:44.215Z",
   "posts": [
+    {
+      "title": "AI 算命站：一个边缘 Worker 的三道信任边界",
+      "description": "适用读者：正在把一个大模型接口包成一个能收钱、能注册、能上线的小产品的全栈工程师；写过「调通就发」的 AI demo，然后被积分透支、脏 JSON、重复注册教育过的人；以及任何觉得「算命网站」这类项目技术含量低、直到自己动手写第二个接口的人——它的难点从来不在 prompt。 技术栈：Cloudflare Worker",
+      "url": "https://blog.zhoujun.dev/article/fortune-worker-trust-boundaries/",
+      "publishedAt": "2026-11-30T03:18:31.000Z"
+    },
     {
       "title": "DevBox：把 42 个在线工具做成一个可维护的产品，而不是 42 个页面",
       "description": "适用读者：写过几个「小工具页面」，然后发现它们要么各写一套布局、要么三个月后没人敢加第 10 个功能的前端工程师；正在用 Vue 3 + Vite 做一个多入口、多路由站点，却不想让首页 bundle 越滚越大的人；以及任何被「在线工具站」这类项目低估过的人——42 个工具的集合，难点从来不是那 42 个算法。 结论先",
@@ -115,12 +121,6 @@
       "description": "适用读者：想在 Windows 上做「单文件桌面应用」的 Go 与前端开发者；正在评估 WebView2 壳方案、或打算手写 Markdown 解析器的人；关心体积、启动、保存语义与安全边界的工程师 结论先行：MicroMD 把约 3.17 MiB 的 exe、零依赖的 HTML 界面和一个手写 Markdown 解析",
       "url": "https://blog.zhoujun.dev/article/micromd-3mb-markdown-reader/",
       "publishedAt": "2026-11-05T02:33:13.000Z"
-    },
-    {
-      "title": "NanoSSH：13 MB 的 Windows SSH 客户端怎么做",
-      "description": "适用读者：想用 Go 加 WebView 做轻量桌面工具，或正在处理终端字节流、SSH 协议细节的开发者。 结论先行：这个项目的关键不在功能数量，而在几处容易错的边界：IPC 的序列化方式、终端字节流的反压、PTY 参数顺序、主机密钥信任模型和 Windows 平台细节。 阅读时间约 30 分钟 | 难度：进阶 | 收",
-      "url": "https://blog.zhoujun.dev/article/nanoss-windows-ssh-client/",
-      "publishedAt": "2026-11-05T02:32:27.000Z"
     }
   ]
 }
