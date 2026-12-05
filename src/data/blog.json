@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulAt": "2026-12-04T02:34:05.245Z",
+  "lastSuccessfulAt": "2026-12-05T09:48:53.099Z",
   "posts": [
     {
       "title": "AI 算命站：一个边缘 Worker 的三道信任边界",
