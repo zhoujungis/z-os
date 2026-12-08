@@ -1,7 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulAt": "2026-12-07T10:33:41.198Z",
+  "lastSuccessfulAt": "2026-12-08T12:24:16.417Z",
   "posts": [
+    {
+      "title": "30 个应用的门户：快照同步与中文检索",
+      "description": "适用读者：手上有一堆散落的项目、想把它们收进一个自己站得住的门户的人；正在给中文站点做站内搜索，被「输入两个字搜不到」教育过的人；以及任何想搞清楚「静态站到底能不能不撒谎」的人——这个项目的答案是可以，但代价是每条数据都要有来源。 技术栈：Astro 7（ output: 'static' ）+ TypeScript",
+      "url": "https://blog.zhoujun.dev/article/z-os-static-portal-snapshots-and-cjk-search/",
+      "publishedAt": "2026-12-08T10:14:24.000Z"
+    },
     {
       "title": "AI 算命站：一个边缘 Worker 的三道信任边界",
       "description": "适用读者：正在把一个大模型接口包成一个能收钱、能注册、能上线的小产品的全栈工程师；写过「调通就发」的 AI demo，然后被积分透支、脏 JSON、重复注册教育过的人；以及任何觉得「算命网站」这类项目技术含量低、直到自己动手写第二个接口的人——它的难点从来不在 prompt。 技术栈：Cloudflare Worker",
@@ -115,12 +121,6 @@
       "description": "适用读者：想用 GitHub Actions 做长期数据采集、又不想买服务器的人；正在设计「抓取、去重、渲染、LLM 归纳」流水线的人；好奇免费额度下怎样把一次分析拆成多天跑完的人 结论先行：InterviewAtlas 的难点不在写爬虫，而在三件事——把增量判断做在请求之前、把落盘做成幂等、把模型调用做成可预算可缓存",
       "url": "https://blog.zhoujun.dev/article/interviewatlas-daily-crawl-llm-analysis/",
       "publishedAt": "2026-11-05T02:33:57.000Z"
-    },
-    {
-      "title": "micromd：3 MB 的单文件 Markdown 阅读器",
-      "description": "适用读者：想在 Windows 上做「单文件桌面应用」的 Go 与前端开发者；正在评估 WebView2 壳方案、或打算手写 Markdown 解析器的人；关心体积、启动、保存语义与安全边界的工程师 结论先行：MicroMD 把约 3.17 MiB 的 exe、零依赖的 HTML 界面和一个手写 Markdown 解析",
-      "url": "https://blog.zhoujun.dev/article/micromd-3mb-markdown-reader/",
-      "publishedAt": "2026-11-05T02:33:13.000Z"
     }
   ]
 }
