@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-09T13:41:52.177Z",
-  "lastSuccessfulAt": "2026-12-09T13:41:52.177Z",
+  "lastAttemptAt": "2026-12-10T16:00:03.807Z",
+  "lastSuccessfulAt": "2026-12-10T16:00:03.807Z",
   "repositories": [
     {
       "key": "ai-devops",
@@ -200,11 +200,11 @@
       "fullName": "zhoujungis/InterviewAtlas",
       "description": "InterviewAtlas · 面经整合分析。由 GitHub Actions自动采集 牛客网 / 面试鸭 / 掘金 的国内公司面试经验，并由大模型基于此数据自动分析生成总结文档。累计收录超过3万条面试经验，覆盖超过150家公司，并由Github Actions持续更新与维护。",
       "url": "https://github.com/zhoujungis/InterviewAtlas",
-      "stars": 3,
+      "stars": 4,
       "forks": 0,
       "language": "Python",
       "topics": [],
-      "pushedAt": "2026-12-09T13:01:35Z",
+      "pushedAt": "2026-12-10T15:41:19Z",
       "archived": false,
       "latestRelease": null,
       "syncStatus": "success"
@@ -502,7 +502,7 @@
         "publishedAt": "2026-10-27T09:34:52Z",
         "prerelease": false
       },
-      "syncStatus": "stale"
+      "syncStatus": "success"
     }
   ]
 }
