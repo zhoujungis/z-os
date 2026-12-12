@@ -6,14 +6,9 @@
       "name": "Blog",
       "url": "https://blog.zhoujun.dev",
       "status": "operational",
-      "checkedAt": "2026-12-11T16:25:52.625Z",
-      "responseMs": 433,
+      "checkedAt": "2026-12-12T15:37:08.229Z",
+      "responseMs": 117,
       "history": [
-        {
-          "checkedAt": "2026-12-05T09:04:24.655Z",
-          "status": "operational",
-          "responseMs": 194
-        },
         {
           "checkedAt": "2026-12-06T08:52:58.219Z",
           "status": "operational",
@@ -43,6 +38,11 @@
           "checkedAt": "2026-12-11T16:25:52.625Z",
           "status": "operational",
           "responseMs": 433
+        },
+        {
+          "checkedAt": "2026-12-12T15:37:08.229Z",
+          "status": "operational",
+          "responseMs": 117
         }
       ]
     },
@@ -51,14 +51,9 @@
       "name": "Music",
       "url": "https://music.zhoujun.dev/",
       "status": "operational",
-      "checkedAt": "2026-12-11T16:25:52.625Z",
-      "responseMs": 252,
+      "checkedAt": "2026-12-12T15:37:08.229Z",
+      "responseMs": 123,
       "history": [
-        {
-          "checkedAt": "2026-12-05T09:04:24.655Z",
-          "status": "operational",
-          "responseMs": 192
-        },
         {
           "checkedAt": "2026-12-06T08:52:58.219Z",
           "status": "operational",
@@ -88,6 +83,11 @@
           "checkedAt": "2026-12-11T16:25:52.625Z",
           "status": "operational",
           "responseMs": 252
+        },
+        {
+          "checkedAt": "2026-12-12T15:37:08.229Z",
+          "status": "operational",
+          "responseMs": 123
         }
       ]
     },
@@ -96,14 +96,9 @@
       "name": "Routewise",
       "url": "https://routewise-ai.pages.dev/",
       "status": "operational",
-      "checkedAt": "2026-12-11T16:25:52.625Z",
-      "responseMs": 209,
+      "checkedAt": "2026-12-12T15:37:08.229Z",
+      "responseMs": 92,
       "history": [
-        {
-          "checkedAt": "2026-12-05T09:04:24.655Z",
-          "status": "operational",
-          "responseMs": 221
-        },
         {
           "checkedAt": "2026-12-06T08:52:58.219Z",
           "status": "operational",
@@ -133,6 +128,11 @@
           "checkedAt": "2026-12-11T16:25:52.625Z",
           "status": "operational",
           "responseMs": 209
+        },
+        {
+          "checkedAt": "2026-12-12T15:37:08.229Z",
+          "status": "operational",
+          "responseMs": 92
         }
       ]
     },
@@ -141,14 +141,9 @@
       "name": "Happy Games",
       "url": "https://happy-games.pages.dev/",
       "status": "operational",
-      "checkedAt": "2026-12-11T16:25:52.625Z",
-      "responseMs": 581,
+      "checkedAt": "2026-12-12T15:37:08.229Z",
+      "responseMs": 155,
       "history": [
-        {
-          "checkedAt": "2026-12-05T09:04:24.655Z",
-          "status": "operational",
-          "responseMs": 496
-        },
         {
           "checkedAt": "2026-12-06T08:52:58.219Z",
           "status": "operational",
@@ -178,6 +173,11 @@
           "checkedAt": "2026-12-11T16:25:52.625Z",
           "status": "operational",
           "responseMs": 581
+        },
+        {
+          "checkedAt": "2026-12-12T15:37:08.229Z",
+          "status": "operational",
+          "responseMs": 155
         }
       ]
     },
@@ -186,14 +186,9 @@
       "name": "Block World 3D",
       "url": "https://block-world-3d.pages.dev/",
       "status": "operational",
-      "checkedAt": "2026-12-11T16:25:52.625Z",
-      "responseMs": 518,
+      "checkedAt": "2026-12-12T15:37:08.229Z",
+      "responseMs": 179,
       "history": [
-        {
-          "checkedAt": "2026-12-05T09:04:24.655Z",
-          "status": "operational",
-          "responseMs": 371
-        },
         {
           "checkedAt": "2026-12-06T08:52:58.219Z",
           "status": "operational",
@@ -223,6 +218,11 @@
           "checkedAt": "2026-12-11T16:25:52.625Z",
           "status": "operational",
           "responseMs": 518
+        },
+        {
+          "checkedAt": "2026-12-12T15:37:08.229Z",
+          "status": "operational",
+          "responseMs": 179
         }
       ]
     },
@@ -231,14 +231,9 @@
       "name": "Echo Space",
       "url": "https://echo-space-run.pages.dev/",
       "status": "operational",
-      "checkedAt": "2026-12-11T16:25:52.625Z",
-      "responseMs": 405,
+      "checkedAt": "2026-12-12T15:37:08.229Z",
+      "responseMs": 187,
       "history": [
-        {
-          "checkedAt": "2026-12-05T09:04:24.655Z",
-          "status": "operational",
-          "responseMs": 227
-        },
         {
           "checkedAt": "2026-12-06T08:52:58.219Z",
           "status": "operational",
@@ -268,6 +263,11 @@
           "checkedAt": "2026-12-11T16:25:52.625Z",
           "status": "operational",
           "responseMs": 405
+        },
+        {
+          "checkedAt": "2026-12-12T15:37:08.229Z",
+          "status": "operational",
+          "responseMs": 187
         }
       ]
     }
