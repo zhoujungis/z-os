@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-14T16:24:02.880Z",
-  "lastSuccessfulAt": "2026-12-14T16:24:02.880Z",
+  "lastAttemptAt": "2026-12-15T20:54:53.943Z",
+  "lastSuccessfulAt": "2026-12-15T20:54:53.943Z",
   "repositories": [
     {
       "key": "ai-devops",
@@ -146,7 +146,7 @@
       "fullName": "zhoujungis/halo_music",
       "description": "HALO Music 是一个基于 Cloudflare Pages、Pages Functions 和 D1 的支持睡眠模式、桌面透明歌词和离线管理的音乐平台应用，同时提供 Andriod客户端和Electron 桌面客户端。它把多个平台的搜索结果统一成 HALO Track 数据结构，在浏览器端完成搜索、播放、歌词和歌单交互，在服务端负责鉴权、缓存、音频解析和公开歌单导入。",
       "url": "https://github.com/zhoujungis/halo_music",
-      "stars": 20,
+      "stars": 29,
       "forks": 4,
       "language": "JavaScript",
       "topics": [
@@ -200,11 +200,11 @@
       "fullName": "zhoujungis/InterviewAtlas",
       "description": "InterviewAtlas · 面经整合分析。由 GitHub Actions自动采集 牛客网 / 面试鸭 / 掘金 的国内公司面试经验，并由大模型基于此数据自动分析生成总结文档。累计收录超过3万条面试经验，覆盖超过150家公司，并由Github Actions持续更新与维护。",
       "url": "https://github.com/zhoujungis/InterviewAtlas",
-      "stars": 4,
+      "stars": 5,
       "forks": 0,
       "language": "Python",
       "topics": [],
-      "pushedAt": "2026-12-14T15:53:52Z",
+      "pushedAt": "2026-12-15T20:35:00Z",
       "archived": false,
       "latestRelease": null,
       "syncStatus": "success"
