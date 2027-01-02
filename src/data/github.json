@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2027-01-01T08:55:46.847Z",
-  "lastSuccessfulAt": "2027-01-01T08:55:46.847Z",
+  "lastAttemptAt": "2027-01-02T08:32:10.368Z",
+  "lastSuccessfulAt": "2027-01-02T08:32:10.368Z",
   "repositories": [
     {
       "key": "ai-devops",
@@ -204,7 +204,7 @@
       "forks": 0,
       "language": "Python",
       "topics": [],
-      "pushedAt": "2027-01-01T08:30:17Z",
+      "pushedAt": "2027-01-02T08:07:24Z",
       "archived": false,
       "latestRelease": null,
       "syncStatus": "success"
@@ -469,7 +469,7 @@
       "fullName": "zhoujungis/z-desktop",
       "description": "AI Computer Workspace — AI 原生 Windows 桌面工作台。Z Desktop 让 AI 在用户授权下观察电脑、理解任务、调用工具、操作应用、验证结果并完成任务。它不是“只会聊天的侧边栏”，而是一个把 **LLM 规划能力** 与 **本机真实执行能力** 接起来的桌面 Agent：文件、Shell、进程、窗口、GUI、浏览器、截图、剪贴板都是它的工具，而每一次高风险动作都必须经过 Rust 侧的安全校验与用户审批。",
       "url": "https://github.com/zhoujungis/z-desktop",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
       "language": "Rust",
       "topics": [],
